@@ -7,3 +7,44 @@ registeredUsers : ℙ USER
 passwords : USER ↦ PASSWORD
 
 registeredUsers = dom passwords
+
+
+
+//Sign up Opertion 
+Signup
+ΔAuthSystem
+u? : USER
+p? : PASSWORD
+
+u? ∉ registeredUsers
+
+registeredUsers' = registeredUsers ∪ {u?}
+passwords' = passwords ∪ {u? ↦ p?}
+
+
+//Login Operation 
+Login
+ΞAuthSystem
+u? : USER
+p? : PASSWORD
+success! : BOOL
+
+u? ∈ registeredUsers ∧ passwords(u?) = p?
+
+success! = TRUE
+
+//UserAlreadyExist
+UserAlreadyExists
+ΞAuthSystem
+u? : USER
+
+u? ∈ registeredUsers
+
+
+//Invalidlogin
+InvalidLogin
+ΞAuthSystem
+u? : USER
+p? : PASSWORD
+
+u? ∉ registeredUsers ∨ passwords(u?) ≠ p?
