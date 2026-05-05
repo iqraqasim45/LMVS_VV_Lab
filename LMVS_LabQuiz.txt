@@ -1,0 +1,32 @@
+mkdir LMVS_VV_Lab
+cd LMVS_VV_Lab
+git init
+
+git add verification_log.txt
+git commit -m "Initial verification log added"
+
+git status
+git log
+
+git add verification_log.txt
+git commit -m "Updated verification log"
+
+git push -u origin main
+
+
+github issues 
+Requirement 1:
+Vagueness → “very fast” is not measurable
+
+Requirement 2:
+Ambiguity → “securely and properly” is not clear
+
+Issue 1:
+Title: Vague performance requirement
+Label: vagueness
+Fix: define time like “2 seconds”
+
+Issue 2:
+Title: Ambiguous security requirement
+Label: ambiguity
+Fix: define authentication method clearly
