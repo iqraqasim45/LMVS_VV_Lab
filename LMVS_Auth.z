@@ -1,0 +1,9 @@
+//System State Schema 
+
+[USER, PASSWORD]
+
+AuthSystem
+registeredUsers : ℙ USER
+passwords : USER ↦ PASSWORD
+
+registeredUsers = dom passwords
